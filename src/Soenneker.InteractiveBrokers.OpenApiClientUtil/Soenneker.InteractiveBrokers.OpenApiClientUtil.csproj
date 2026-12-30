@@ -49,6 +49,6 @@
         <PackageReference Include="Soenneker.InteractiveBrokers.HttpClients" Version="11.0.1" Condition="!Exists('../../../soenneker.interactivebrokers.httpclients/src/Soenneker.InteractiveBrokers.HttpClients/Soenneker.InteractiveBrokers.HttpClients.csproj')" />
         <ProjectReference Include="../../../soenneker.interactivebrokers.openapiclient/src/Soenneker.InteractiveBrokers.OpenApiClient/Soenneker.InteractiveBrokers.OpenApiClient.csproj" Condition="Exists('../../../soenneker.interactivebrokers.openapiclient/src/Soenneker.InteractiveBrokers.OpenApiClient/Soenneker.InteractiveBrokers.OpenApiClient.csproj')" />
         <PackageReference Include="Soenneker.InteractiveBrokers.OpenApiClient" Version="11.0.1" Condition="!Exists('../../../soenneker.interactivebrokers.openapiclient/src/Soenneker.InteractiveBrokers.OpenApiClient/Soenneker.InteractiveBrokers.OpenApiClient.csproj')" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.934" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.935" />
     </ItemGroup>
 </Project>
